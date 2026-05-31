@@ -1,0 +1,62 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xportedObj/
+/[Cc]rashReports/
+/[Bb]ackup*/
+
+# Keep Unity build outputs for this submission.
+# Do not ignore Builds/ or *.app, because macOS builds are .app bundles.
+# /[Bb]uild/
+# /[Bb]uilds/
+
+# Unity generated asset store tools
+/[Aa]ssets/[Aa]ssetStoreTools*/
+
+# Visual Studio / Rider / VS Code generated files
+.vs/
+.idea/
+.consulo/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Generated debug symbols
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity packages / build exports not needed in source control
+*.apk
+*.aab
+*.unitypackage
+*.stacktrace
+
+# Crash reports
+sysinfo.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional local env / tooling
+.gradle/
